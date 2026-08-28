@@ -5,3 +5,4 @@ Nome: Gustavo
 Desenvolvimento de Sistemas
 ## Turma
 Terceiro DS
+Praticar os principais comandos do Git e GitHub
